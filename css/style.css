@@ -1,9 +1,10 @@
 /* ===== RESET BÁSICO ===== */
 :root {
   --verde-ceremonia: #90b08b;
-  --fondo-general: url("../img/FondoImagen.jpeg");
+  --fondo-general: url("../img/FondoBeis.PNG");
 }
 
+/* TODO [Diseño] Probar una serif para párrafos y campos y reservar la manuscrita para títulos. */
 body {
   margin: 0;
   font-family: "Kaushan Script", cursive;
@@ -127,21 +128,8 @@ body > .ceremony-image {
 }
 
 body > .celebration-image {
-  position: relative;
-  isolation: isolate;
   padding: 0;
-  background: #fdf7eb url("../img/FondoBeis.PNG") center / cover no-repeat;
-}
-
-.celebration-image::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-  background: linear-gradient(to bottom, transparent 72%, rgba(253, 247, 235, 0.35) 86%, #fdf7eb 100%);
-  -webkit-mask-image: none;
-  mask-image: none;
+  background: transparent;
 }
 
 .ceremony-image::before {
@@ -164,10 +152,15 @@ body > .celebration-image {
 }
 
 .celebration-image > img {
+  filter: url("#cielo-celebracion");
   display: block;
   width: 100%;
   height: auto;
   margin: 0 auto;
+  mix-blend-mode: multiply;
+  --fade: linear-gradient(to bottom, transparent, #000 5%, #000 82%, transparent);
+  -webkit-mask-image: var(--fade);
+  mask-image: var(--fade);
 }
 
 .ceremony-text,
@@ -219,12 +212,6 @@ body > .celebration-text {
   margin-top: 10px;
 }
 
-/* ===== CELEBRACIÓN ===== */
-.celebration-image {
-  min-height: 420px;
-  background: url("../img/FondoCelebracionNew.jpg") center / cover no-repeat;
-}
-
 /* ===== TIMELINE ===== */
 body > .timeline {
   width: 100%;
@@ -238,6 +225,7 @@ body > .timeline {
   width: 100%;
   max-width: 100%;
   height: auto;
+  mix-blend-mode: multiply;
 }
 
 /* ===== BUSES ===== */
@@ -409,6 +397,7 @@ body > .photos {
   font-size: clamp(1.25rem, 3vw, 2rem);
 }
 
+/* TODO [Diseño] Probar verde oliva oscuro en el reproductor y comprobar el contraste de los controles. */
 .playlist-card {
   display: flex;
   align-items: center;

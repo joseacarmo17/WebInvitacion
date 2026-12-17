@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Fernando y Patricia</title>
+  <!-- TODO [Mejora] Añadir título, descripción e imagen Open Graph y probar la vista previa en WhatsApp. -->
 
   <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap" rel="stylesheet">
@@ -20,6 +21,7 @@
   </div>
 
   <!-- 🎵 Música (opcional) -->
+  <!-- TODO [Opcional] Añadir el MP3 y un control de reproducción o retirar el audio sin archivo. -->
   <audio id="music" loop>
     <source src="
     audio/musica.mp3" type="audio/mpeg">
@@ -64,12 +66,25 @@
   </section>
 
   <!-- TIMELINE -->
+  <!-- TODO [Mejora] Ofrecer los horarios del cronograma en texto accesible además de la ilustración. -->
   <section id="timeline" class="timeline" aria-label="Timeline">
       <img src="img/timelineNew.jpg" alt="Programa del día de la boda" loading="lazy">
   </section>
 
   <!-- 4️⃣ CELEBRACIÓN -->
   <section class="celebration-image" aria-label="Imagen de la celebración">
+    <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+      <defs>
+        <filter id="cielo-celebracion" color-interpolation-filters="sRGB">
+          <!-- Intensificar los azules sin teñir el papel ni los tonos cálidos. -->
+          <feColorMatrix values="0.38 0 -0.38 0 1
+                                 0.10 0 -0.10 0 1
+                                 0    0  0    0 1
+                                 0    0  0    1 0" result="azules"/>
+          <feBlend in="SourceGraphic" in2="azules" mode="multiply"/>
+        </filter>
+      </defs>
+    </svg>
     <img src="img/FondoCelebracionNew.jpg" alt="Celebración">
   </section>
 
@@ -85,6 +100,8 @@
   </section>
 
     <!-- 6️⃣ AUTOBUSES -->
+  <!-- TODO [Antes del envío] Confirmar las vueltas y unificar horarios con las FAQ (21:00 y fin de fiesta frente a 22:00 y 00:30). -->
+  <!-- TODO [Mejora] Enlazar el punto exacto de recogida en Jardines de Murillo. -->
   <section class="buses">
     <div class="buses-icon">
       <img src="img/london-bus.svg" alt="Autobús rojo de Londres" width="48" height="72">
@@ -116,6 +133,7 @@
   </section>
 
   <!-- PLAYLIST -->
+  <!-- TODO [Antes del envío] Probar desde otra cuenta si los invitados pueden añadir canciones a la lista. -->
   <section class="playlist" aria-labelledby="playlist-title">
     <div class="playlist-pattern" aria-hidden="true">
       <img src="img/disco.png" alt=""><img src="img/copa.png" alt=""><img src="img/musica.png" alt=""><img src="img/disco.png" alt="">
@@ -152,6 +170,7 @@
   </section>
 
   <!-- FOTOS DE LOS INVITADOS -->
+  <!-- TODO [Antes del envío] Sustituir forms.gle/XXXX y probar la subida desde un móvil de invitado, o dejar oculta la sección. -->
   <section class="photos" aria-labelledby="photos-title">
     <img class="photos-camera" src="img/Camara.png" alt="" loading="lazy">
     <h2 id="photos-title">¡Queremos ver<br>tus fotos!</h2>
@@ -160,6 +179,7 @@
   </section>
 
   <!-- PREGUNTAS COMUNES -->
+  <!-- TODO [Antes del envío] Revisar tildes, mayúsculas, Utrera y el formato de las horas en las respuestas. -->
   <section class="faq" aria-labelledby="faq-title">
     <h2 id="faq-title">Preguntas frecuentes</h2>
     <div class="faq-list">
@@ -191,6 +211,7 @@
 
 
     <!-- 5️⃣ HOTELES CERCANOS -->
+  <!-- TODO [Antes del envío] Verificar nombres y distancias y sustituir los dos enlaces genéricos por las fichas de los hoteles. -->
   <section class="hotels">
     <h2>Hoteles cercanos</h2>
 
@@ -215,6 +236,8 @@
   <!-- 5️⃣ CONFIRMAR ASISTENCIA -->
   <section id="asistencia" class="rsvp" aria-labelledby="rsvp-title">
     <h2 id="rsvp-title">¿Asistirás?</h2>
+    <!-- TODO [Antes del envío] Indicar fecha límite y aclarar si se responde por persona o por grupo. -->
+    <!-- TODO [Antes del envío] Permitir confirmar o declinar y omitir las preguntas de menú y bus si no se asiste. -->
     <form class="rsvp-form" id="rsvp-form">
       <label for="guest-name">Nombre y apellidos</label>
       <input id="guest-name" name="nombre" type="text" autocomplete="name" required>
@@ -223,6 +246,7 @@
       <textarea id="guest-intolerances" name="intolerancias" rows="3" placeholder="Indica tus alergias o intolerancias, si tienes alguna"></textarea>
 
       <fieldset>
+        <!-- TODO [Mejora] Distinguir ida, vuelta y ambos trayectos y preguntar el turno de regreso cuando proceda. -->
         <legend>¿Necesitarás bus?</legend>
         <div class="rsvp-options">
           <label><input type="radio" name="bus" value="si" required> Sí</label>
@@ -239,11 +263,12 @@
   <section class="gifts" aria-labelledby="gifts-title">
     <h2 id="gifts-title">Nuestro mejor regalo eres tú</h2>
     <p>Lo más importante para nosotros es compartir este día contigo. Si además quieres hacernos un regalo, te dejamos nuestros datos. ¡Gracias de corazón!</p>
-    <!-- Sustituir este texto por vuestro IBAN antes de publicar. -->
+    <!-- TODO [Antes del envío] Decidir si se publica el IBAN y sustituir el texto provisional o quitar el bloque. -->
     <p class="gifts-iban"><strong>IBAN:</strong> Pendiente de añadir</p>
   </section>
 
   <!-- 6️⃣ AGRADECIMIENTO -->
+  <!-- TODO [Diseño] Probar una acuarela de los novios para cerrar la invitación a juego con la portada. -->
   <section class="thanks">
     <h2>Gracias</h2>
     <p>
