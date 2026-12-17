@@ -158,8 +158,9 @@ body > .celebration-image {
 .ceremony-image > img {
   display: block;
   margin: 0 auto;
-  width: 60%;
+  width: 76%;
   height: auto;
+  mix-blend-mode: multiply;
 }
 
 .celebration-image > img {
@@ -221,7 +222,7 @@ body > .celebration-text {
 /* ===== CELEBRACIÓN ===== */
 .celebration-image {
   min-height: 420px;
-  background: url("../img/FondoCelebracion.jpeg") center / cover no-repeat;
+  background: url("../img/FondoCelebracionNew.jpg") center / cover no-repeat;
 }
 
 /* ===== TIMELINE ===== */
